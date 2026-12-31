@@ -27,10 +27,17 @@ On Linux, install Obsidian yourself from [obsidian.md/download](https://obsidian
    make
    ```
 
-   This installs into `~/Documents/pei-notes`. To use another folder, new or existing:
+   This creates the vault in `~/Documents/my-vault`. That name is only a placeholder, so pick your own:
 
    ```bash
-   make VAULT="$HOME/Documents/my-vault"
+   make VAULT="$HOME/Documents/<your-vault-name>"
+   ```
+
+   The folder can be new or an existing vault. To avoid typing the path every time, save it in a `local.mk` file,
+   which git ignores:
+
+   ```bash
+   echo 'VAULT := $(HOME)/Documents/<your-vault-name>' > local.mk
    ```
 
 2. In Obsidian, choose **Open folder as vault** and select that folder.
@@ -39,6 +46,37 @@ On Linux, install Obsidian yourself from [obsidian.md/download](https://obsidian
 
 If the vault already has a configuration, quit Obsidian first. The previous configuration is saved in
 `.obsidian.backup-<date>` inside the vault. Your notes are not modified.
+
+## Plugins
+
+| Plugin | What it is for |
+|---|---|
+| **Notes and tasks** | |
+| Calendar | Monthly calendar in the sidebar that opens the daily note for each day |
+| Checklist | Sidebar panel that collects the tasks tagged `#todo` from all notes |
+| Kanban | Boards with columns and cards, saved as Markdown |
+| Excalidraw | Drawings and diagrams |
+| Granola Sync | Imports meeting notes from [Granola](https://www.granola.ai) (needs an API key) |
+| **Search and navigation** | |
+| Omnisearch | Searches all notes, sorted by relevance |
+| Homepage | Opens a chosen note or view as the home page |
+| Mononote | Keeps each note in a single tab |
+| Remember Cursor Position | Reopens each note where you left off |
+| Settings Search | Searches the settings (archived, does not load in Obsidian 1.16.2) |
+| **Writing** | |
+| Outliner | Moves and folds list items together with their sub-items |
+| Highlightr | Highlights text in several colors |
+| cMenu | Floating toolbar with formatting buttons |
+| Paste URL into Selection | Turns selected text into a link when you paste a URL |
+| Dictionary | Definitions and synonyms, from online services |
+| **Appearance** | |
+| Banners | Header images for notes |
+| Image Toolkit | Zooms and rotates images when you click them |
+| Style Settings | Adjusts the options that a theme offers |
+| Theme Picker | Previews and switches installed themes |
+| Last Modified Timestamp | Shows creation and modification dates in the status bar |
+| **Export** | |
+| Better Export PDF | PDF export with preview, bookmarks, header and footer |
 
 ## Commands
 
