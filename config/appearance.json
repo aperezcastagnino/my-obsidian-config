@@ -1,0 +1,10 @@
+{
+  "accentColor": "",
+  "baseFontSize": 19,
+  "theme": "obsidian",
+  "translucency": true,
+  "showViewHeader": false,
+  "showRibbon": true,
+  "nativeMenus": true,
+  "cssTheme": "Catppuccin"
+}

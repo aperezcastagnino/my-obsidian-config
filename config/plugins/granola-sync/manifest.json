@@ -1,0 +1,11 @@
+{
+  "id": "granola-sync",
+  "name": "Granola Sync",
+  "version": "3.0.0",
+  "minAppVersion": "1.5.7",
+  "description": "Sync Granola meeting notes into your vault using the official Granola API.",
+  "author": "Tom Elliot",
+  "authorUrl": "https://www.tomelliot.net/",
+  "isDesktopOnly": true,
+  "fundingUrl": "https://buymeacoffee.com/kayaic"
+}
